@@ -1,4 +1,3 @@
-![PCB-KCT-29-ink-a-bot](./traceflow_concept.jpg)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Hackathon](https://img.shields.io/badge/PCB%20Cupid-Hardware%20Hackathon%204.0-blue.svg)](https://github.com/<your-username>/TEAM-29)
 [![Ultrasonic](https://img.shields.io/badge/Ultrasonic-Auto%20Detection-orange.svg)](firmware/controller/controller.ino)
@@ -7,7 +6,7 @@
 [![Backend](https://img.shields.io/badge/Python-Flask%20%2B%20SQLite-brightgreen.svg)](server/app.py)
 [![Tests](https://img.shields.io/badge/tests-5%20passing-brightgreen.svg)](tests/test_server.py)
 [![Team](https://img.shields.io/badge/Team-29-brightgreen.svg)](https://github.com/<your-username>/TEAM-29) 
-
+![PCB-KCT-29-ink-a-bot](./aa.jpeg)
 TraceFlow: Smart Material Tracking for Factories
 Team 29 | Sri Ramakrishna Institute of Technology | PCB Cupid Hardware Hackathon 4.0
 TraceFlow is a low-cost smart station that tracks factory materials automatically. When material comes close, an ultrasonic sensor detects it, an ESP32-CAM captures its image, and an RFID reader identifies it from its tag. The image, tag ID and time are saved as one record, so the factory always sees what is available, with no manual entry.
