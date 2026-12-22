@@ -1,3 +1,4 @@
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Hackathon](https://img.shields.io/badge/PCB%20Cupid-Hardware%20Hackathon%204.0-blue.svg)](https://github.com/<your-username>/TEAM-29)
 [![Ultrasonic](https://img.shields.io/badge/Ultrasonic-Auto%20Detection-orange.svg)](firmware/controller/controller.ino)
@@ -6,18 +7,19 @@
 [![Backend](https://img.shields.io/badge/Python-Flask%20%2B%20SQLite-brightgreen.svg)](server/app.py)
 [![Tests](https://img.shields.io/badge/tests-5%20passing-brightgreen.svg)](tests/test_server.py)
 [![Team](https://img.shields.io/badge/Team-29-brightgreen.svg)](https://github.com/<your-username>/TEAM-29) 
+
 ![PCB-KCT-29-ink-a-bot](./aa.jpeg)
 TraceFlow: Smart Material Tracking for Factories
 Team 29 | Sri Ramakrishna Institute of Technology | PCB Cupid Hardware Hackathon 4.0
 TraceFlow is a low-cost smart station that tracks factory materials automatically. When material comes close, an ultrasonic sensor detects it, an ESP32-CAM captures its image, and an RFID reader identifies it from its tag. The image, tag ID and time are saved as one record, so the factory always sees what is available, with no manual entry.
 > **Detect, capture, identify, update.**
-![TraceFlow concept](images/traceflow_concept.jpg)
+![TraceFlow concept]
 Concept rendering of the station (ultrasonic sensor, RFID reader and material bays).
 Why it matters
 Only 16% of surveyed manufacturers report real-time monitoring across production, and 33% call real-time visibility a major quality challenge (Zebra Technologies, 2024 Manufacturing Vision Study).
 Manual stock registers lag behind the shop floor, causing missing material, wasted offcuts and stock-outs.
 How it works
-![Architecture](images/system_architecture.png)
+![Architecture]
 The HC-SR04 measures distance continuously. Three consecutive readings below the threshold count as an arrival (debouncing).
 The ESP32 controller calls the ESP32-CAM, which captures a JPEG and uploads it to the server.
 The controller waits up to 5 seconds for an RFID tag scan on the RC522.
